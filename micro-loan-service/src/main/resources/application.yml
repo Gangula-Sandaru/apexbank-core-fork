@@ -23,11 +23,6 @@ spring:
       hibernate:
         default_schema: micro_loan_schema
         dialect: org.hibernate.dialect.PostgreSQLDialect
-  security:
-    oauth2:
-      resourceserver:
-        jwt:
-          issuer-uri: ${jwt-issuer-uri}
 
 management:
   endpoint:
